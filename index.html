@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>热浪印花局 · 东南亚 12 月热销印花</title>
+<meta name="description" content="200 款东南亚 12 月热销印花档案：街头字母、信仰图腾、卡通城市、复古标语。" />
+<meta name="theme-color" content="#F2E9D8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23E23A1A'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23F2E9D8' font-family='sans-serif'%3E印%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=ZCOOL+QingKe+HuangYou&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { paper: '#F2E9D8', ink: '#15120D', chili: '#E23A1A', mango: '#F2AE00', jade: '#0B6B52', cobalt: '#2C46C8' },
+        fontFamily: { display: ['"ZCOOL QingKe HuangYou"', 'sans-serif'], body: ['"Noto Sans SC"', 'sans-serif'], mono: ['"DM Mono"', 'monospace'], bebas: ['"Bebas Neue"', 'sans-serif'] }
+      }
+    }
+  }
+</script>
+<style>
+  :root {
+    --paper: #F2E9D8;
+    --paper-2: #E7DAC2;
+    --cream: #FBF7EE;
+    --ink: #15120D;
+    --chili: #E23A1A;
+    --mango: #F2AE00;
+    --jade: #0B6B52;
+    --cobalt: #2C46C8;
+    --line: rgba(21, 18, 13, .18);
+    --header-h: 64px;
+  }
+  * { box-sizing: border-box; }
+  button, input, select { font-family: inherit; color: inherit; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Noto Sans SC', sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--chili); color: var(--cream); }
+  .font-display { font-family: 'ZCOOL QingKe HuangYou', sans-serif; }
+  .font-bebas { font-family: 'Bebas Neue', sans-serif; }
+  .font-mono { font-family: 'DM Mono', monospace; }
+  .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  /* ---------- texture & chrome ---------- */
+  #grain {
+    position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: .32;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.38'/%3E%3C/svg%3E");
+  }
+  #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--chili); z-index: 130; transition: width .1s linear; }
+  #preloader {
+    position: fixed; inset: 0; z-index: 200; background: var(--ink); color: var(--paper);
+    display: flex; flex-direction: column; justify-content: space-between; padding: 28px 32px 26px;
+    transition: transform .9s cubic-bezier(.76, 0, .24, 1);
+  }
+  body.loaded #preloader { transform: translateY(-101%); }
+  #preloader .pl-big { font-family: 'Bebas Neue', sans-serif; font-size: clamp(130px, 30vw, 360px); line-height: .78; letter-spacing: -.01em; color: var(--mango); }
+  #preloader .pl-bar { height: 2px; background: rgba(242, 233, 216, .2); overflow: hidden; }
+  #preloader .pl-bar i { display: block; height: 100%; width: 0; background: var(--chili); transition: width .2s linear; }
+  #siteHeader {
+    position: fixed; top: 0; left: 0; right: 0; height: var(--header-h); z-index: 90;
+    display: flex; align-items: center; transition: background .3s, box-shadow .3s, height .3s;
+  }
+  #siteHeader.scrolled { background: rgba(242, 233, 216, .92); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--ink); }
+  .logo-mark { width: 34px; height: 34px; background: var(--chili); color: var(--cream); display: grid; place-items: center; font-family: 'ZCOOL QingKe HuangYou', sans-serif; font-size: 23px; border: 1.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); transform: rotate(-4deg); }
+  .nav-link { position: relative; font-size: 13px; font-weight: 700; letter-spacing: .02em; }
+  .nav-link::after { content: ''; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--chili); transition: right .3s cubic-bezier(.2,.8,.2,1); }
+  .nav-link:hover::after { right: 0; }
+
+  /* ---------- hero ---------- */
+  .hero { position: relative; overflow: hidden; padding-top: calc(var(--header-h) + 26px); }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(circle at 80% 16%, rgba(242, 174, 0, .33), transparent 36%), radial-gradient(circle at 4% 78%, rgba(226, 58, 26, .14), transparent 38%), radial-gradient(circle at 50% 110%, rgba(11, 107, 82, .12), transparent 42%);
+  }
+  .hero-grid-bg {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(to right, rgba(21,18,13,.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(21,18,13,.07) 1px, transparent 1px);
+    background-size: 72px 72px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.75), transparent 72%);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,.75), transparent 72%);
+  }
+  .hero-ghost {
+    position: absolute; right: -2vw; bottom: 2vh; font-family: 'Bebas Neue', sans-serif; font-size: 44vw; line-height: .7;
+    color: transparent; -webkit-text-stroke: 1px rgba(21, 18, 13, .12); pointer-events: none; user-select: none;
+    transform: rotate(-2deg);
+  }
+  .hero-kicker { display: inline-flex; align-items: center; gap: 10px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+  .hero-kicker .dot { width: 8px; height: 8px; background: var(--chili); border-radius: 50%; animation: blink 1.5s infinite; }
+  @keyframes blink { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.72); } }
+  .hero h1 { font-family: 'ZCOOL QingKe HuangYou', sans-serif; font-weight: 400; margin: 0; line-height: .84; letter-spacing: .01em; }
+  .hero h1 .line { display: block; white-space: nowrap; }
+  .hero h1 .l1 { font-size: clamp(74px, 11.4vw, 176px); }
+  .hero h1 .l2 { font-size: clamp(84px, 13vw, 200px); color: var(--chili); text-shadow: 5px 5px 0 var(--ink); position: relative; z-index: 1; }
+  .hero h1 .l3 { font-size: clamp(80px, 12.2vw, 188px); color: var(--mango); -webkit-text-stroke: 2.5px var(--ink); text-shadow: 7px 7px 0 var(--ink); }
+  .hero-sticker { display: inline-block; background: var(--mango); border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; padding: 5px 10px; transform: rotate(-7deg); }
+  .btn-ink { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--ink); color: var(--paper); border: 1.5px solid var(--ink); padding: 14px 24px; font-weight: 700; font-size: 14px; box-shadow: 4px 4px 0 var(--chili); transition: transform .25s, box-shadow .25s, background .25s; }
+  .btn-ink:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--chili); background: var(--chili); }
+  .btn-line { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1.5px solid var(--ink); padding: 14px 24px; font-weight: 700; font-size: 14px; transition: background .25s, transform .25s; }
+  .btn-line:hover { background: var(--mango); transform: translateY(-2px); }
+
+  .hero-art { position: relative; height: clamp(420px, 45vw, 610px); }
+  .polaroid {
+    position: absolute; background: #fff; border: 1.5px solid var(--ink); padding: 9px 9px 0;
+    box-shadow: 8px 8px 0 rgba(21, 18, 13, .92); transition: box-shadow .5s;
+    will-change: transform;
+    transform: rotate(var(--r, 0deg)) translate(var(--mx, 0px), var(--my, 0px));
+  }
+  .polaroid img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #f7f4ec; border: 1px solid rgba(21,18,13,.12); }
+  .polaroid .cap { display: flex; justify-content: space-between; align-items: center; height: 30px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .03em; gap: 6px; }
+  .polaroid::before {
+    content: ''; position: absolute; top: -13px; left: 32%; width: 68px; height: 22px;
+    background: rgba(242, 174, 0, .78); border-left: 1px dashed rgba(21,18,13,.25); border-right: 1px dashed rgba(21,18,13,.25);
+    transform: rotate(-4deg); z-index: 3;
+  }
+  .polaroid:hover { z-index: 10 !important; box-shadow: 14px 14px 0 var(--ink); }
+  .pol-a { width: 43%; left: 0; top: 7%; --r: -7deg; z-index: 3; }
+  .pol-b { width: 39%; right: 5%; top: 0; --r: 5deg; z-index: 4; }
+  .pol-b::before { background: rgba(226, 58, 26, .72); }
+  .pol-c { width: 42%; left: 19%; bottom: 1%; --r: 3deg; z-index: 5; }
+  .pol-c::before { background: rgba(44, 70, 200, .55); }
+  .pol-d { width: 35%; right: 0; bottom: 3%; --r: -9deg; z-index: 2; }
+  .pol-d::before { background: rgba(11, 107, 82, .6); }
+  .stamp { position: absolute; width: 128px; height: 128px; right: -4%; top: -6%; z-index: 8; animation: spin 18s linear infinite; pointer-events: none; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .sticker-200 {
+    position: absolute; left: -6%; bottom: 8%; z-index: 9; width: 112px; height: 112px; border-radius: 50%;
+    background: var(--mango); border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(8deg);
+    font-family: 'Bebas Neue', sans-serif; line-height: .8;
+  }
+  .sticker-200 b { font-size: 58px; font-weight: 400; }
+  .sticker-200 span { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .1em; margin-top: 5px; }
+  .float-tag { position: absolute; left: 2%; top: 3%; z-index: 8; background: var(--ink); color: var(--paper); font-family: 'DM Mono', monospace; font-size: 10px; padding: 6px 10px; transform: rotate(-5deg); box-shadow: 3px 3px 0 var(--mango); }
+  .hero-anim { opacity: 0; transform: translateY(26px); transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+  body.loaded .hero-anim { opacity: 1; transform: none; }
+  body.loaded .d1 { transition-delay: .05s; } body.loaded .d2 { transition-delay: .14s; } body.loaded .d3 { transition-delay: .23s; }
+  body.loaded .d4 { transition-delay: .32s; } body.loaded .d5 { transition-delay: .42s; } body.loaded .d6 { transition-delay: .52s; }
+
+  /* ---------- ticker ---------- */
+  .ticker { background: var(--ink); color: var(--paper); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); overflow: hidden; padding: 14px 0; position: relative; z-index: 5; }
+  .ticker-track { display: flex; width: max-content; animation: marquee 26s linear infinite; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-item { display: flex; align-items: center; gap: 22px; padding-right: 22px; font-family: 'ZCOOL QingKe HuangYou', sans-serif; font-size: clamp(22px, 2.6vw, 36px); white-space: nowrap; letter-spacing: .03em; }
+  .ticker-item i { font-style: normal; color: var(--mango); font-size: .8em; animation: spin 6s linear infinite; }
+  .ticker-item:nth-child(3n) i { color: var(--chili); }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+
+  /* ---------- generic section ---------- */
+  .wrap { width: 100%; max-width: 1440px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+  @media (min-width: 768px) { .wrap { padding-left: 40px; padding-right: 40px; } }
+  .sec-label { display: inline-flex; align-items: center; gap: 10px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+  .sec-label::before { content: ''; width: 26px; height: 2px; background: currentColor; }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .75s cubic-bezier(.2,.8,.2,1), transform .75s cubic-bezier(.2,.8,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .img-fallback { background: repeating-linear-gradient(45deg, #e7dac2, #e7dac2 8px, #f2e9d8 8px, #f2e9d8 16px); }
+
+  /* ---------- overview (dark) ---------- */
+  .overview { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; }
+  .overview::before { content: ''; position: absolute; width: 560px; height: 560px; border-radius: 50%; right: -180px; top: -200px; background: radial-gradient(circle, rgba(242,174,0,.22), transparent 68%); pointer-events: none; }
+  .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: clamp(62px, 7.6vw, 116px); line-height: .78; color: var(--mango); }
+  .stat-card { border-top: 1px solid rgba(242,233,216,.25); padding-top: 16px; }
+  .fam-bar { height: 8px; background: rgba(242,233,216,.13); overflow: hidden; }
+  .fam-bar i { display: block; height: 100%; width: 0; transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
+  .overview.in .fam-bar i { width: var(--w); }
+  .fam-row { display: grid; grid-template-columns: 108px 1fr 44px; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid rgba(242,233,216,.12); }
+  @media (min-width: 768px) { .fam-row { grid-template-columns: 150px 1fr 54px; gap: 20px; } }
+
+  /* ---------- top 12 ---------- */
+  .rank-scroller { display: flex; gap: 16px; overflow-x: auto; padding: 34px 20px 32px; scroll-snap-type: x mandatory; cursor: grab; }
+  .rank-scroller.dragging { cursor: grabbing; scroll-snap-type: none; }
+  @media (min-width: 768px) { .rank-scroller { padding-left: 40px; padding-right: 40px; gap: 22px; } }
+  .rank-card { flex: 0 0 218px; scroll-snap-align: start; position: relative; text-align: left; border: 0; background: transparent; padding: 0; cursor: pointer; }
+  @media (min-width: 768px) { .rank-card { flex-basis: 252px; } }
+  .rank-num { font-family: 'Bebas Neue', sans-serif; font-size: 76px; line-height: .72; color: var(--chili); position: absolute; left: -6px; top: -34px; z-index: 2; text-shadow: 3px 3px 0 var(--paper); pointer-events: none; }
+  .rank-img { aspect-ratio: 3 / 4; border: 1.5px solid var(--ink); background: #fff; overflow: hidden; box-shadow: 5px 5px 0 var(--ink); transition: transform .35s, box-shadow .35s; position: relative; }
+  .rank-card:hover .rank-img { transform: translate(-4px,-4px); box-shadow: 10px 10px 0 var(--ink); }
+  .rank-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+  .rank-card:hover .rank-img img { transform: scale(1.06); }
+  .rank-body { padding-top: 12px; }
+  .rank-heat { display: inline-flex; align-items: center; gap: 4px; background: var(--ink); color: var(--paper); font-family: 'DM Mono', monospace; font-size: 9px; padding: 3px 7px; }
+  .rank-heat b { color: var(--mango); font-weight: 500; }
+
+  /* ---------- catalog ---------- */
+  .catalog { background: var(--paper); position: relative; }
+  .filter-bar { position: sticky; top: var(--header-h); z-index: 45; background: rgba(242,233,216,.93); backdrop-filter: blur(12px); border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); margin-top: 26px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--ink); border-radius: 999px; padding: 7px 13px; font-size: 12px; font-weight: 700; white-space: nowrap; background: transparent; cursor: pointer; transition: background .2s, color .2s, transform .2s, box-shadow .2s; }
+  .chip:hover { transform: translateY(-1px); box-shadow: 2px 2px 0 var(--ink); }
+  .chip.active { background: var(--ink); color: var(--paper); box-shadow: 2px 2px 0 var(--chili); }
+  .chip .cnt { font-family: 'DM Mono', monospace; font-size: 10px; opacity: .6; font-weight: 400; }
+  .chip.active .cnt { opacity: .85; color: var(--mango); }
+  .chip-region { border-style: dashed; font-family: 'DM Mono', monospace; font-weight: 500; letter-spacing: .04em; padding: 6px 10px; }
+  .chip-region.active { border-style: solid; background: var(--chili); border-color: var(--ink); color: var(--cream); box-shadow: 2px 2px 0 var(--ink); }
+  .search-box { display: flex; align-items: center; gap: 8px; border: 1.5px solid var(--ink); background: var(--cream); padding: 0 12px; height: 38px; border-radius: 999px; transition: box-shadow .2s; }
+  .search-box:focus-within { box-shadow: 3px 3px 0 var(--mango); }
+  .search-box input { background: transparent; outline: none; border: 0; font-family: 'DM Mono', monospace; font-size: 12px; width: 152px; color: var(--ink); }
+  .search-box input::placeholder { color: rgba(21,18,13,.45); }
+  .sort-select { height: 38px; border: 1.5px solid var(--ink); background: var(--cream); border-radius: 999px; padding: 0 30px 0 14px; font-size: 12px; font-weight: 700; outline: none; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2315120D' stroke-width='1.5' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+
+  .grid-prints { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 11px; padding-bottom: 28px; }
+  @media (min-width: 640px) { .grid-prints { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; } }
+  @media (min-width: 1024px) { .grid-prints { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; } }
+  @media (min-width: 1400px) { .grid-prints { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 30px 22px; } }
+  .p-card { position: relative; width: 100%; text-align: left; background: var(--cream); border: 1.5px solid var(--ink); border-radius: 15px; overflow: hidden; box-shadow: 3px 3px 0 rgba(21,18,13,.95); cursor: pointer; transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; opacity: 0; transform: translateY(22px); }
+  .p-card.in { opacity: 1; transform: none; }
+  .p-card.in:hover { transform: translate(-4px,-4px) rotate(-.55deg); box-shadow: 9px 9px 0 var(--ink); z-index: 3; }
+  .p-img { position: relative; aspect-ratio: 4 / 5; background: #fff; overflow: hidden; }
+  .p-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.8,.2,1), filter .4s; }
+  .p-card:hover .p-img img { transform: scale(1.07); }
+  .p-num { position: absolute; top: 8px; left: 8px; z-index: 2; background: var(--paper); border: 1px solid var(--ink); padding: 1px 5px; font-family: 'DM Mono', monospace; font-size: 9px; font-weight: 500; line-height: 1.5; }
+  .p-reg { position: absolute; top: 8px; right: 8px; z-index: 2; background: var(--ink); color: var(--paper); font-family: 'DM Mono', monospace; font-size: 9px; padding: 1px 5px; line-height: 1.5; }
+  .p-view { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 2; background: var(--mango); color: var(--ink); border: 1.5px solid var(--ink); text-align: center; font-size: 11px; font-weight: 900; padding: 7px 0; transform: translateY(46px); opacity: 0; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .3s; }
+  .p-card:hover .p-view { transform: none; opacity: 1; }
+  .p-body { padding: 9px 9px 11px; border-top: 1.5px solid var(--ink); position: relative; }
+  .p-body::before { content: ''; position: absolute; left: 0; top: -1.5px; width: 100%; height: 3px; background: var(--fam); transform-origin: left; transform: scaleX(0); transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+  .p-card:hover .p-body::before { transform: scaleX(1); }
+  .p-gid { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: -.02em; line-height: 1.3; }
+  .p-fam { display: flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .p-fam i { width: 7px; height: 7px; border-radius: 50%; background: var(--fam); flex: none; }
+  .p-pal { display: flex; gap: 3px; margin-left: auto; }
+  .p-pal i { width: 8px; height: 8px; border: 1px solid rgba(21,18,13,.25); border-radius: 50%; }
+
+  /* ---------- notes ---------- */
+  .notes { background: var(--paper-2); border-top: 2px solid var(--ink); }
+  .note-card { position: relative; overflow: hidden; border: 1.5px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); min-height: 280px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: transform .35s, box-shadow .35s; }
+  .note-card:hover { transform: translate(-4px,-4px); box-shadow: 10px 10px 0 var(--ink); }
+  .note-card .big-index { font-family: 'Bebas Neue', sans-serif; font-size: 118px; line-height: .72; opacity: .22; position: absolute; right: 12px; top: 6px; }
+  .note-card .note-thumb { display: flex; gap: 6px; }
+  .note-card .note-thumb img { width: 48px; height: 62px; object-fit: cover; border: 1.5px solid currentColor; background: #fff; transform: rotate(-3deg); box-shadow: 2px 2px 0 currentColor; }
+  .note-card .note-thumb img:last-child { transform: rotate(3deg); }
+  .note-en { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; }
+  .note-card h3 { font-family: 'ZCOOL QingKe HuangYou', sans-serif; font-weight: 400; font-size: clamp(38px, 4vw, 58px); line-height: .95; margin: 6px 0 8px; }
+  .note-card p { font-size: 13px; line-height: 1.8; opacity: .88; max-width: 34ch; }
+
+  /* ---------- footer ---------- */
+  footer { background: var(--ink); color: var(--paper); overflow: hidden; }
+  .footer-big { font-family: 'Bebas Neue', sans-serif; font-size: clamp(76px, 16vw, 240px); line-height: .76; color: transparent; -webkit-text-stroke: 1.5px rgba(242,233,216,.55); white-space: nowrap; }
+
+  /* ---------- modal ---------- */
+  #modal { position: fixed; inset: 0; z-index: 140; display: flex; align-items: center; justify-content: center; padding: 14px; opacity: 0; pointer-events: none; transition: opacity .28s; }
+  #modal.open { opacity: 1; pointer-events: auto; }
+  .modal-backdrop { position: absolute; inset: 0; background: rgba(12,10,7,.76); backdrop-filter: blur(9px); }
+  .modal-panel { position: relative; width: 100%; max-width: 1000px; max-height: 93vh; background: var(--paper); border: 2px solid var(--ink); box-shadow: 12px 12px 0 rgba(0,0,0,.55); display: grid; grid-template-columns: 1.05fr .95fr; overflow: hidden; transform: translateY(22px) scale(.975); transition: transform .38s cubic-bezier(.2,.8,.2,1); }
+  #modal.open .modal-panel { transform: none; }
+  .modal-img { background: #fff; border-right: 1.5px solid var(--ink); display: flex; align-items: center; justify-content: center; min-height: 300px; overflow: hidden; position: relative; }
+  .modal-img img { width: 100%; height: 100%; max-height: 86vh; object-fit: contain; }
+  .modal-close { position: absolute; top: 10px; right: 10px; z-index: 5; width: 38px; height: 38px; border-radius: 50%; background: var(--ink); color: var(--paper); border: 1.5px solid var(--ink); font-size: 20px; line-height: 1; display: grid; place-items: center; cursor: pointer; transition: transform .2s, background .2s; }
+  .modal-close:hover { background: var(--chili); transform: rotate(90deg); }
+  .modal-info { padding: 30px 26px 24px; overflow-y: auto; display: flex; flex-direction: column; }
+  .modal-gid { font-family: 'DM Mono', monospace; font-size: clamp(20px, 2.2vw, 30px); font-weight: 500; letter-spacing: -.03em; line-height: 1.15; word-break: break-all; }
+  .m-chip { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--ink); padding: 5px 10px; font-size: 12px; font-weight: 700; border-radius: 999px; }
+  .m-chip i { width: 8px; height: 8px; border-radius: 50%; }
+  .pal-swatch { flex: 1; border: 1.5px solid var(--ink); padding: 8px 8px 7px; min-width: 0; }
+  .pal-swatch b { display: block; height: 42px; margin-bottom: 7px; }
+  .pal-swatch span { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .02em; }
+  .heat-track { height: 10px; background: var(--paper-2); border: 1.5px solid var(--ink); overflow: hidden; }
+  .heat-track i { display: block; height: 100%; background: repeating-linear-gradient(45deg, var(--chili), var(--chili) 6px, var(--ink) 6px, var(--ink) 9px); }
+  .m-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--ink); padding: 11px 14px; font-size: 12px; font-weight: 700; cursor: pointer; background: transparent; transition: background .2s, transform .2s, color .2s; }
+  .m-btn:hover { background: var(--mango); transform: translateY(-2px); }
+  .m-btn.dark { background: var(--ink); color: var(--paper); }
+  .m-btn.dark:hover { background: var(--chili); }
+  .m-btn:disabled { opacity: .3; pointer-events: none; }
+  @media (max-width: 780px) {
+    .modal-panel { grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; display: block; }
+    .modal-img { max-height: 43vh; border-right: 0; border-bottom: 1.5px solid var(--ink); }
+    .modal-img img { max-height: 43vh; }
+    .modal-info { overflow: visible; padding: 20px 18px 22px; }
+  }
+
+  @keyframes modalIn { from { opacity: 0; transform: scale(.965) translateY(8px); } to { opacity: 1; transform: none; } }
+  #toTop { position: fixed; right: 16px; bottom: 18px; z-index: 60; width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: var(--paper); border: 1.5px solid var(--ink); box-shadow: 3px 3px 0 var(--chili); cursor: pointer; display: grid; place-items: center; opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .3s, transform .3s, background .2s; }
+  #toTop.show { opacity: 1; pointer-events: auto; transform: none; }
+  #toTop:hover { background: var(--chili); }
+
+  @media (max-width: 767px) {
+    :root { --header-h: 58px; }
+    .hero { padding-top: calc(var(--header-h) + 16px); }
+    .hero h1 .l2 { text-shadow: 3px 3px 0 var(--ink); }
+    .hero h1 .l3 { -webkit-text-stroke: 2px var(--ink); text-shadow: 5px 5px 0 var(--ink); }
+    .hero-art { height: 430px; margin-top: 30px; }
+    .stamp { width: 94px; height: 94px; right: 0; top: -4%; }
+    .sticker-200 { width: 86px; height: 86px; left: 0; bottom: 5%; }
+    .sticker-200 b { font-size: 44px; }
+    .polaroid { padding: 7px 7px 0; box-shadow: 5px 5px 0 rgba(21,18,13,.92); }
+    .polaroid .cap { height: 24px; font-size: 8px; }
+    .polaroid::before { width: 48px; height: 16px; top: -9px; }
+    .rank-num { font-size: 60px; top: -26px; }
+    .note-card { min-height: 250px; padding: 18px; }
+    .note-card h3 { font-size: 34px; }
+    .note-card .note-thumb img { width: 38px; height: 50px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    .hero-anim, .reveal, .p-card { opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<noscript><style>#preloader{display:none!important}.hero-anim,.reveal,.p-card{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div id="grain"></div>
+<div id="progress"></div>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="flex items-start justify-between gap-4">
+    <div>
+      <div class="font-mono text-[10px] tracking-[.18em] opacity-70">TROPIC PRINT BUREAU / SEA</div>
+      <div class="font-display text-[26px] leading-none mt-1">热浪印花局</div>
+    </div>
+    <div class="font-mono text-[10px] tracking-[.12em] opacity-70 text-right leading-relaxed">VOL.12 — 2026<br/>DECEMBER ARCHIVE</div>
+  </div>
+  <div>
+    <div class="flex items-end justify-between gap-4">
+      <div class="pl-big" id="plCount">00</div>
+      <div class="font-mono text-[10px] tracking-[.1em] opacity-70 pb-2 text-right">LOADING<br/>HOT PRINTS</div>
+    </div>
+    <div class="pl-bar mt-6"><i id="plBar"></i></div>
+  </div>
+  <div class="flex items-center justify-between font-mono text-[10px] tracking-[.1em] opacity-60">
+    <span>STREET TYPE / FAITH &amp; TRIBE / CARTOON CITY / RETRO SLOGAN</span>
+    <span>200 PICKS</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="siteHeader">
+  <div class="wrap w-full flex items-center justify-between gap-4">
+    <a href="#top" class="flex items-center gap-3 shrink-0" aria-label="回到首页">
+      <span class="logo-mark">印</span>
+      <span class="leading-none">
+        <span class="font-display text-[21px] block">热浪印花局</span>
+        <span class="font-mono text-[8px] tracking-[.14em] opacity-60 block mt-[3px]">TROPIC PRINT BUREAU</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 lg:gap-9">
+      <a class="nav-link" href="#overview">热浪速览</a>
+      <a class="nav-link" href="#top12">热销 TOP 12</a>
+      <a class="nav-link" href="#catalog">全部印花 <span class="font-mono text-[10px] opacity-60">200</span></a>
+      <a class="nav-link" href="#notes">印花观察</a>
+    </nav>
+    <a href="#catalog" class="hidden sm:inline-flex items-center gap-2 bg-ink text-paper text-[12px] font-bold px-4 py-2.5 border-[1.5px] border-ink shadow-[3px_3px_0_#E23A1A] hover:bg-chili hover:-translate-y-0.5 transition">
+      进入图鉴 <span class="font-mono text-[11px]">↓</span>
+    </a>
+    <a href="#catalog" class="sm:hidden inline-flex items-center justify-center w-9 h-9 bg-ink text-paper rounded-full text-[15px]" aria-label="进入图鉴">↓</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-ghost" aria-hidden="true">DEC</div>
+
+    <div class="wrap relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-4 items-center">
+        <!-- copy -->
+        <div class="lg:col-span-7 xl:col-span-7">
+          <div class="hero-kicker hero-anim d1">
+            <span class="dot"></span>
+            <span>VOL.12 — 2026 / 东南亚热销印花档案</span>
+          </div>
+
+          <h1 class="mt-6 mb-6 lg:mt-8 lg:mb-8">
+            <span class="line l1 hero-anim d2">十二月</span>
+            <span class="line l2 hero-anim d3">热销</span>
+            <span class="line l3 hero-anim d4">印花</span>
+          </h1>
+
+          <div class="flex flex-wrap items-center gap-3 hero-anim d5">
+            <p class="text-[14px] md:text-[15px] leading-[1.9] max-w-[46ch] text-ink/85">
+              从街头字母、信仰图腾，到卡通萌趣与复古标语——<br class="hidden sm:block" />
+              把赤道的热浪，直接印在胸口。200 款首图，一次看完。
+            </p>
+            <span class="hero-sticker hidden xl:inline-block">HOT 200 PICKS</span>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 mt-7 hero-anim d6">
+            <a href="#catalog" class="btn-ink">浏览全部 200 款 <span class="font-mono text-[12px]">→</span></a>
+            <a href="#top12" class="btn-line">先看 TOP 12 <span class="font-mono text-[11px]">✦</span></a>
+          </div>
+
+          <div class="hero-anim d6 flex flex-wrap items-center gap-x-6 gap-y-2 mt-8 pt-5 border-t border-ink/20 max-w-[560px]">
+            <div><span class="font-bebas text-[28px] leading-none align-middle">200</span><span class="text-[11px] font-bold ml-1">款首图</span></div>
+            <div><span class="font-bebas text-[28px] leading-none align-middle">06</span><span class="text-[11px] font-bold ml-1">大热区</span></div>
+            <div><span class="font-bebas text-[28px] leading-none align-middle">04</span><span class="text-[11px] font-bold ml-1">印花语汇</span></div>
+            <div class="font-mono text-[10px] tracking-[.06em] opacity-60">UPDATED 12.2026</div>
+          </div>
+        </div>
+
+        <!-- art collage -->
+        <div class="lg:col-span-5 xl:col-span-5 relative">
+          <div class="hero-art hero-anim d4" id="heroArt">
+            <div class="float-tag">DEC / SEASON 12</div>
+            <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
+              <circle cx="60" cy="60" r="57" fill="#E23A1A" stroke="#15120D" stroke-width="2" />
+              <circle cx="60" cy="60" r="49" fill="none" stroke="#F2E9D8" stroke-width="1" stroke-dasharray="2 4" />
+              <text font-family="DM Mono, monospace" font-size="9.5" fill="#F2E9D8" letter-spacing="2.1">
+                <textPath href="#circlePath">SEA · DEC 2026 · HOT PRINTS · </textPath>
+              </text>
+              <text x="60" y="58" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="27" fill="#F2E9D8">12</text>
+              <text x="60" y="73" text-anchor="middle" font-family="DM Mono, monospace" font-size="7" fill="#F2E9D8" letter-spacing="1.5">MONTH</text>
+            </svg>
+
+            <figure class="polaroid pol-a" data-depth="22">
+              <img src="images/607338622735712.jpg" alt="街头字母印花商品首图" />
+              <figcaption class="cap"><span>NO.157</span><span>BROOKLYN / ID</span></figcaption>
+            </figure>
+            <figure class="polaroid pol-b" data-depth="-18">
+              <img src="images/607344226366703.jpg" alt="粉色印花商品首图" />
+              <figcaption class="cap"><span>NO.176</span><span>PINK X / TH</span></figcaption>
+            </figure>
+            <figure class="polaroid pol-c" data-depth="16">
+              <img src="images/606832420591686.jpg" alt="卡通猫咪印花商品首图" />
+              <figcaption class="cap"><span>NO.148</span><span>3 CATS / VN</span></figcaption>
+            </figure>
+            <figure class="polaroid pol-d" data-depth="-24">
+              <img src="images/607099950061565.jpg" alt="蓝金翅膀印花商品首图" />
+              <figcaption class="cap"><span>NO.183</span><span>WARRIOR / PH</span></figcaption>
+            </figure>
+
+            <div class="sticker-200"><b>200</b><span>PICKS / DEC</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <!-- OVERVIEW (dark) -->
+  <section class="overview py-20 md:py-28" id="overview">
+    <div class="wrap">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+        <div class="lg:col-span-5 reveal">
+          <div class="sec-label text-mango">MONTHLY OVERVIEW / 十二月速览</div>
+          <h2 class="font-display text-[46px] md:text-[72px] leading-[.95] mt-5">
+            十二月的热浪，<br />
+            <span class="text-mango">长这样。</span>
+          </h2>
+          <p class="text-[14px] leading-[1.95] text-paper/75 mt-6 max-w-[42ch]">
+            我们把 200 张商品首图摊开，按印花语言重新归了四类。黑白底仍是货架的安全牌，但真正抢镜的，是高饱和撞色、信仰符号，以及带点旧味的复古大字。
+          </p>
+          <div class="mt-8 flex items-center gap-4">
+            <span class="font-bebas text-[76px] leading-none text-chili">39°</span>
+            <span class="text-[12px] leading-relaxed opacity-70">赤道热浪<br />持续整月</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 reveal">
+            <div class="stat-card"><div class="stat-num">200</div><div class="text-[12px] font-bold mt-3">款热销印花</div><div class="font-mono text-[9px] opacity-50 mt-1">TOTAL PICKS</div></div>
+            <div class="stat-card"><div class="stat-num">06</div><div class="text-[12px] font-bold mt-3">大热区</div><div class="font-mono text-[9px] opacity-50 mt-1">ID / TH / VN / MY / PH / SG</div></div>
+            <div class="stat-card"><div class="stat-num">04</div><div class="text-[12px] font-bold mt-3">印花语汇</div><div class="font-mono text-[9px] opacity-50 mt-1">PRINT FAMILIES</div></div>
+            <div class="stat-card"><div class="stat-num">50</div><div class="text-[12px] font-bold mt-3">每类平均款数</div><div class="font-mono text-[9px] opacity-50 mt-1">EVENLY SPLIT</div></div>
+          </div>
+
+          <div class="mt-12 reveal">
+            <div class="flex items-center justify-between mb-2">
+              <div class="sec-label text-paper/70">FAMILY HEAT / 印花家族热度</div>
+              <div class="font-mono text-[10px] opacity-50">AVG INDEX / 100</div>
+            </div>
+            <div id="famBars" class="mt-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOP 12 -->
+  <section class="py-20 md:py-28 relative overflow-hidden" id="top12">
+    <div class="wrap">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+        <div>
+          <div class="sec-label text-chili">HOT LIST / 本月热销</div>
+          <h2 class="font-display text-[48px] md:text-[82px] leading-[.9] mt-4">
+            TOP 12 <span class="text-chili">热销印花</span>
+          </h2>
+        </div>
+        <p class="text-[13px] leading-[1.9] max-w-[34ch] text-ink/70">
+          综合色彩张力、图案完整度与节庆季适配度，挑出 12 款最想印在胸口的设计。左右滑动查看。
+        </p>
+      </div>
+    </div>
+    <div class="rank-scroller no-scrollbar" id="rankScroller"></div>
+    <div class="wrap flex items-center gap-3 text-[11px] font-mono opacity-55">
+      <span>← DRAG / SCROLL →</span><span class="flex-1 h-px bg-ink/20"></span><span>12 OF 200</span>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="catalog pb-16 md:pb-24" id="catalog">
+    <div class="wrap pt-20 md:pt-28">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+        <div>
+          <div class="sec-label text-jade">THE FULL INDEX / 全部图鉴</div>
+          <h2 class="font-display text-[48px] md:text-[82px] leading-[.9] mt-4">
+            200 款 <span style="-webkit-text-stroke:2px var(--ink); color:transparent;">一次看完</span>
+          </h2>
+        </div>
+        <p class="text-[13px] leading-[1.9] max-w-[36ch] text-ink/70">
+          按印花家族、热区或商品编号筛选。点击任意卡片查看大图、主色色卡与完整信息。
+        </p>
+      </div>
+    </div>
+
+    <!-- sticky filter -->
+    <div class="filter-bar" id="filterBar">
+      <div class="wrap py-3">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5" id="familyChips"></div>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar flex-1" id="regionChips"></div>
+            <div class="flex items-center gap-2 shrink-0">
+              <label class="search-box">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+                <input id="searchInput" type="search" inputmode="numeric" autocomplete="off" placeholder="搜索商品ID" aria-label="按商品编号搜索" />
+              </label>
+              <select class="sort-select" id="sortSelect" aria-label="排序方式">
+                <option value="default">默认排序</option>
+                <option value="heat">热度优先</option>
+                <option value="new">最新收录</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap pt-6">
+      <div class="flex items-center justify-between gap-4 mb-5">
+        <div class="font-mono text-[11px] tracking-[.04em]"><span id="resultCount">200</span> / 200 PICKS</div>
+        <button id="resetBtn" class="hidden text-[11px] font-bold underline decoration-chili decoration-2 underline-offset-4 hover:text-chili">重置筛选 ↺</button>
+      </div>
+      <div class="grid-prints" id="grid"></div>
+      <div id="emptyState" class="hidden py-20 text-center">
+        <div class="font-bebas text-[88px] leading-none text-chili">404</div>
+        <p class="font-display text-[28px] mt-2">没找到这条印花</p>
+        <p class="text-[13px] opacity-65 mt-2">换一个商品编号，或清空筛选再试一次。</p>
+        <button id="emptyReset" class="btn-line mt-6">清空筛选</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="notes py-20 md:py-28" id="notes">
+    <div class="wrap">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+        <div>
+          <div class="sec-label text-cobalt">PRINT NOTES / 印花观察</div>
+          <h2 class="font-display text-[46px] md:text-[76px] leading-[.92] mt-4">
+            四种语汇，<br />四种卖点。
+          </h2>
+        </div>
+        <p class="text-[13px] leading-[1.9] max-w-[36ch] text-ink/70">
+          同样是印花，背后藏着不同的购买理由：自我表达、信仰认同、社交分享，或者单纯觉得“好看”。
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 mt-12" id="noteCards"></div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="pt-16 md:pt-24">
+  <div class="wrap">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-14">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3">
+          <span class="logo-mark">印</span>
+          <span class="font-display text-[28px] leading-none">热浪印花局</span>
+        </div>
+        <p class="text-[13px] leading-[1.9] text-paper/65 mt-5 max-w-[34ch]">
+          一份关于东南亚十二月印花热浪的非正式档案。200 张首图，四种语汇，一次看完。
+        </p>
+        <div class="flex gap-2 mt-6">
+          <span class="font-mono text-[9px] border border-paper/30 px-3 py-1.5 tracking-[.08em]">VOL.12</span>
+          <span class="font-mono text-[9px] border border-paper/30 px-3 py-1.5 tracking-[.08em]">DEC 2026</span>
+          <span class="font-mono text-[9px] border border-paper/30 px-3 py-1.5 tracking-[.08em]">SEA</span>
+        </div>
+      </div>
+      <div class="md:col-span-3 md:col-start-7">
+        <div class="font-mono text-[10px] tracking-[.12em] text-mango mb-4">INDEX / 目录</div>
+        <ul class="space-y-3 text-[13px]">
+          <li><a href="#overview" class="hover:text-mango transition">热浪速览</a></li>
+          <li><a href="#top12" class="hover:text-mango transition">热销 TOP 12</a></li>
+          <li><a href="#catalog" class="hover:text-mango transition">全部印花 200</a></li>
+          <li><a href="#notes" class="hover:text-mango transition">印花观察</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <div class="font-mono text-[10px] tracking-[.12em] text-mango mb-4">NOTE / 说明</div>
+        <p class="text-[12px] leading-[1.9] text-paper/55">
+          本页为 12 月东南亚热销印花展示企划，商品图片与编号来自原始清单。热区与热度为展示用分组，不代表平台官方数据。
+        </p>
+      </div>
+    </div>
+    <div class="footer-big" aria-hidden="true">HOT PRINTS / SEA</div>
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 py-5 border-t border-paper/15 font-mono text-[9px] tracking-[.08em] text-paper/45">
+      <span>© 2026 TROPIC PRINT BUREAU — A DECEMBER ARCHIVE</span>
+      <span>MADE WITH HEAT &amp; HALFTONE</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" role="dialog" aria-modal="true" aria-label="印花详情">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭详情">×</button>
+    <div class="modal-img"><img id="mImg" src="" alt="" /></div>
+    <div class="modal-info">
+      <div class="flex items-center justify-between gap-4">
+        <span class="font-mono text-[10px] tracking-[.1em] text-chili" id="mIndex">NO.001 / 200</span>
+        <span class="font-mono text-[10px] tracking-[.06em] opacity-55" id="mIdSmall">ID</span>
+      </div>
+      <div class="modal-gid mt-3" id="mGid">601105627754437</div>
+
+      <div class="flex flex-wrap gap-2 mt-5">
+        <span class="m-chip" id="mFam"><i></i><span></span></span>
+        <span class="m-chip" id="mReg"><i></i><span></span></span>
+        <span class="m-chip" id="mSeason">12 月热销</span>
+      </div>
+
+      <p class="text-[13px] leading-[1.95] mt-5 text-ink/80" id="mDesc"></p>
+
+      <div class="mt-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mono text-[9px] tracking-[.12em] opacity-55">COLOR WAY / 主色提取</span>
+          <span class="font-mono text-[9px] opacity-40">AUTO FROM IMAGE</span>
+        </div>
+        <div class="flex gap-2" id="mPalette"></div>
+      </div>
+
+      <div class="mt-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mono text-[9px] tracking-[.12em] opacity-55">HEAT INDEX / 热力指数</span>
+          <span class="font-bebas text-[26px] leading-none" id="mHeat">88</span>
+        </div>
+        <div class="heat-track"><i id="mHeatBar" style="width:0%"></i></div>
+      </div>
+
+      <div class="mt-7 pt-5 border-t border-ink/15 grid grid-cols-2 gap-2">
+        <button class="m-btn dark" id="copyBtn">复制商品 ID</button>
+        <button class="m-btn" id="openImgBtn">查看原图 ↗</button>
+      </div>
+      <div class="grid grid-cols-2 gap-2 mt-2">
+        <button class="m-btn" id="prevBtn">← 上一款</button>
+        <button class="m-btn" id="nextBtn">下一款 →</button>
+      </div>
+      <div class="font-mono text-[9px] opacity-40 mt-4 tracking-[.04em]">TIP: 使用键盘 ← → 切换，ESC 关闭</div>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
